@@ -1,5 +1,3 @@
-Welcome to the A-Frame UX Library (AUXL) wiki!
----
 AUXL Engine v0.2 : Web XR Scenario, Object Generator Engine & Universal Controller System 
 ---
 Wiki Sections
