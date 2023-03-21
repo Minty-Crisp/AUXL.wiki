@@ -1,15 +1,41 @@
-Welcome to the A-Frame UX Library (AUXL) wiki!
----
 AUXL Engine v0.2 : Web XR Scenario, Object Generator Engine & Universal Controller System 
 ---
 Wiki Sections
+
+- Home (Here)
 
 - [System Overview](https://github.com/Minty-Crisp/AUXL/wiki/System-Overview)
 
 - Quick Start Guide
 
 - Building AUXL Scenarios, Zones and Scenes
+- - Scenario
+- - Zone
+- - Scene
 
-- Building AUXL Objects
+- Building Basic AUXL Objects
+- - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
+- - Layer
+- - ObjsGenRing
+- - MultiAssetGen
+- - Horizon
+- - SkyBox
+- - Teleport
+- - ImageSwapper
+- - ImageCarousel
+
+- Building Advanced AUXL Objects
+- - Menu
+- - Book
+- - NPC
+
+- Using Special AUXL Objects
+- - Player
+- - HamMenu
+- - MemoryGame
 
 - Customizing AUXL Controls
+---
+Welcome to the A-Frame UX Library (AUXL) wiki!
+---
+AUXL is a javascript engine built to streamline and unify the creation of Web XR experiences based on A-Frame & Three.js. It provides a variety of critical system, object, scene and scenario building tools that allows the user to create XR experiences as if they were making classic 2D HTML websites. The types of website styles that can be built with are as endless as the web itself. Anything like a portfolio, gallery, blog, virtual tour, visual novel, video game and more. I envision the system to be a combination of tools like Wordpress and Unity with a long term plan to create 2D/3D admin panel like generation tools to open access to all users in creating their own personal XR content. It is being released under the MIT license for all to use and hopefully will help with the adoption of the Web XR ecosystem.
