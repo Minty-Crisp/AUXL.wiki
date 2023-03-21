@@ -201,7 +201,9 @@ SpawnCore
 ---
 - Spawns the Core entity element into the environment. When spawning via a Scenario, Zone, Scene or Book it is added to that respective instruction tracker.
 
-It accepts a single parameter SpawnCore(parent)
+It accepts a single parameter.
+
+SpawnCore(parent)
 - 'parent' is the in-scene entity to which the entity will be attached to. Omit to attach directly to a-scene. parent is mainly used with the Layer object.
 
 	exampleName:{SpawnCore:null},
@@ -211,8 +213,10 @@ DespawnCore
 ---
 - Despawns the Core entity element from the environment. When removing via a Scenario, Zone, Scene or Book it is also removed from that respective instruction tracker.
 
-It accepts two parameters SpawnCore(parent,layer)
-- 'parent' is the in-scene entity to which the entity is attached to.
+It accepts two parameters.
+
+SpawnCore(parent,layer)
+- 'parent' is the in-scene entity to which the entity is removed from.
 - 'layer' is true/false if the Core is being used within the Layer object.
 
 	exampleName:{DespawnCore:null},
@@ -222,7 +226,9 @@ ChangeSelf
 ---
 - Change a Core spawned in the scene. Adjust current information or add new information such as position, material, components, etc...
 
-It accepts a single or array of property/value objects ChangeSelf(propertyValue)
+It accepts a single or array of property/value objects.
+
+ChangeSelf(propertyValue)
 - 'propertyValue' is an object or array of objects that define the name of the property being updated as well as the value such as {property:'name', value: 'value'} or [{property:'name', value: 'value'},{property:'name', value: 'value'}] .
 
 	exampleName:{ChangeSelf:{property:'material', value:{color: 'green', emissive: 'green',}}},
@@ -232,7 +238,9 @@ RemoveComponent
 ---
 - Remove a component or even a property from a Core spawn in the Scene.
 
-It accepts a string or an array of string component/property names RemoveComponent(property)
+It accepts a string or an array of string component/property names.
+
+RemoveComponent(property)
 - 'property' is a string or array of string names.
 
 	exampleName:{RemoveComponent:'test-component'},
@@ -242,7 +250,9 @@ Animate
 ---
 - Add a-frame animation to Core spawned in the scene. If the animation is configured for autoplay will start as soon as the method is ran otherwise will run on delay or event emitted as imported.
 
-It accepts a single or an array of animation objects Animate(animProps)
+It accepts a single or an array of animation objects.
+
+Animate(animProps)
 - 'animProps' is an object or array of objects that define the animation being added along with the name and all required parameters.
 
 	exampleName:{Animate:{name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}},
@@ -252,7 +262,9 @@ EmitEvent
 ---
 - Emit an event from a Core spawned in the scene.
 
-It accepts a string or an array of strings as event names EmitEvent(eventName)
+It accepts a string or an array of strings as event names.
+
+EmitEvent(eventName)
 - 'eventName' is a string or array of strings.
 
 	exampleName:{EmitEvent:'eventName'},
@@ -262,7 +274,9 @@ SetFlag
 ---
 - Add or change a variable with value attached to a Core. Flag and value persist throughout the page session. Used mainly with instruction conditionals.
 
-It accepts a single or an array of objects SetFlag(flagValue)
+It accepts a single or an array of objects.
+
+SetFlag(flagValue)
 - 'flagValue' is an object that defines the flag name and flag value such as {flag:'flagName', value:'flagValue'}
 
 	exampleName:{SetFlag:{flag:'name', value:true}},
@@ -272,7 +286,9 @@ GetFlag
 ---
 - Retrieve a flag value attached to a Core. Used mainly with instruction conditionals.
 
-It accepts a string or an array of strings to check for GetFlag(flag). If a flag does not exist then false will be returned.
+It accepts a string or an array of strings to check for. If a flag does not exist then false will be returned.
+
+GetFlag(flag)
 - 'flag' is a string or array of strings and returns a value or array of values respectively.
 
 	exampleName:{GetFlag:'flagName'},
@@ -283,6 +299,8 @@ EnableDetail
 - Enable a special detailed window that toggles view on raycaster click to provide text information for the Core. Requires the clickable class on entity to function.
 
 It accepts an object that contains at minimum the key 'text' along with the value of the text in addition to the position, textColor, windowColor, windowWidth & windowHeight if needed. If vec3 position is ommitted, then it is placed above current position.
+
+EnableDetail(detailInfo)
 - 'detailInfo' is an object with keys such as text, position, textColor, windowColor, windowWidth & windowHeight.
 
 	exampleName:{EnableDetail:{text: 'Example Text', textColor: 'black', windowColor: 'white', windowWidth: 2, windowHeight: 2}},
@@ -294,6 +312,8 @@ DisableDetail
 
 It does not accept any parameters.
 
+DisableDetail()
+
 	exampleName:{DisableDetail:null},
 - - -
 
@@ -302,6 +322,8 @@ GetEl
 - Retrieve the Core entity element spawned in the scene. Used as a support method in various other functions, but can also be used as an input for Public methods.
 
 It does not accept any parameters, but returns the in-scene DOM element for various uses.
+
+GetEl()
 
 	auxl.exampleName.GetEl()
 - - -
