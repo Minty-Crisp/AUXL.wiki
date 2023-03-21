@@ -15,7 +15,7 @@ Wiki Sections
 
 - Building Basic AUXL Objects
 - - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
-- - Layer
+- - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - ObjsGenRing
 - - MultiAssetGen
 - - Horizon
