@@ -204,7 +204,8 @@ SpawnCore
 It accepts a single parameter.
 
 SpawnCore(parent)
-- 'parent' is the in-scene entity to which the entity will be attached to. Omit to attach directly to a-scene. parent is mainly used with the Layer object.
+
+'parent' is the in-scene entity to which the entity will be attached to. Omit to attach directly to a-scene. parent is mainly used with the Layer object.
 
 	exampleName:{SpawnCore:null},
 - - -
@@ -216,8 +217,9 @@ DespawnCore
 It accepts two parameters.
 
 SpawnCore(parent,layer)
-- 'parent' is the in-scene entity to which the entity is removed from.
-- 'layer' is true/false if the Core is being used within the Layer object.
+
+'parent' is the in-scene entity to which the entity is removed from.
+'layer' is true/false if the Core is being used within the Layer object.
 
 	exampleName:{DespawnCore:null},
 - - -
@@ -229,7 +231,8 @@ ChangeSelf
 It accepts a single or array of property/value objects.
 
 ChangeSelf(propertyValue)
-- 'propertyValue' is an object or array of objects that define the name of the property being updated as well as the value such as {property:'name', value: 'value'} or [{property:'name', value: 'value'},{property:'name', value: 'value'}] .
+
+'propertyValue' is an object or array of objects that define the name of the property being updated as well as the value such as {property:'name', value: 'value'} or [{property:'name', value: 'value'},{property:'name', value: 'value'}] .
 
 	exampleName:{ChangeSelf:{property:'material', value:{color: 'green', emissive: 'green',}}},
 - - -
@@ -241,7 +244,8 @@ RemoveComponent
 It accepts a string or an array of string component/property names.
 
 RemoveComponent(property)
-- 'property' is a string or array of string names.
+
+'property' is a string or array of string names.
 
 	exampleName:{RemoveComponent:'test-component'},
 - - -
@@ -253,7 +257,8 @@ Animate
 It accepts a single or an array of animation objects.
 
 Animate(animProps)
-- 'animProps' is an object or array of objects that define the animation being added along with the name and all required parameters.
+
+'animProps' is an object or array of objects that define the animation being added along with the name and all required parameters.
 
 	exampleName:{Animate:{name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}},
 - - -
@@ -265,7 +270,8 @@ EmitEvent
 It accepts a string or an array of strings as event names.
 
 EmitEvent(eventName)
-- 'eventName' is a string or array of strings.
+
+'eventName' is a string or array of strings.
 
 	exampleName:{EmitEvent:'eventName'},
 - - -
@@ -277,7 +283,8 @@ SetFlag
 It accepts a single or an array of objects.
 
 SetFlag(flagValue)
-- 'flagValue' is an object that defines the flag name and flag value such as {flag:'flagName', value:'flagValue'}
+
+'flagValue' is an object that defines the flag name and flag value such as {flag:'flagName', value:'flagValue'}
 
 	exampleName:{SetFlag:{flag:'name', value:true}},
 - - -
@@ -289,7 +296,8 @@ GetFlag
 It accepts a string or an array of strings to check for. If a flag does not exist then false will be returned.
 
 GetFlag(flag)
-- 'flag' is a string or array of strings and returns a value or array of values respectively.
+
+'flag' is a string or array of strings and returns a value or array of values respectively.
 
 	exampleName:{GetFlag:'flagName'},
 - - -
@@ -301,7 +309,8 @@ EnableDetail
 It accepts an object that contains at minimum the key 'text' along with the value of the text in addition to the position, textColor, windowColor, windowWidth & windowHeight if needed. If vec3 position is ommitted, then it is placed above current position.
 
 EnableDetail(detailInfo)
-- 'detailInfo' is an object with keys such as text, position, textColor, windowColor, windowWidth & windowHeight.
+
+'detailInfo' is an object with keys such as text, position, textColor, windowColor, windowWidth & windowHeight.
 
 	exampleName:{EnableDetail:{text: 'Example Text', textColor: 'black', windowColor: 'white', windowWidth: 2, windowHeight: 2}},
 - - -
