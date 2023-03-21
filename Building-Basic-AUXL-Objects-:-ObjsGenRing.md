@@ -17,7 +17,7 @@ Wiki Sections
 - - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
 - - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - ObjsGenRing (Here)
-- - MultiAssetGen
+- - [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
 - - Horizon
 - - SkyBox
 - - Teleport
