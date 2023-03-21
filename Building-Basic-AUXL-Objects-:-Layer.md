@@ -18,11 +18,11 @@ Wiki Sections
 - - Layer (Here)
 - - [ObjsGenRing](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ObjsGenRing)
 - - [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
-- - Horizon
-- - SkyBox
-- - Teleport
-- - ImageSwapper
-- - ImageCarousel
+- - [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
+- - [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
+- - [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
+- - [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
+- - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
 - Building Advanced AUXL Objects
 - - Menu
@@ -65,6 +65,8 @@ Or more complex such as a Parent with multiple children, grand children and grea
 		child1: {core: auxl.example6},
 	}
 	auxl.exampleLayer = auxl.Layer('exampleLayer', auxl.exampleLayerData);
+
+The Layer generator takes in 2 parameters, an ID and the object that contains the structure. As usual, the ID must match the Layer object.
 
 ---
 Layer Methods :
