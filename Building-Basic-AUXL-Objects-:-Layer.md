@@ -87,6 +87,8 @@ SpawnLayer
 
 It does not accept any parameters.
 
+SpawnLayer()
+
 	exampleLayer:{SpawnLayer:null},
 - - -
 
@@ -94,8 +96,11 @@ DespawnLayer
 ---
 - Despawns the Layer entity element from the environment. When removing via a Scenario, Zone, Scene or Book it is also removed from that respective instruction tracker.
 
-It accepts a single parameters DespawnLayer(other)
-- 'other' is true/false if the Layer was spawned from another AUXL object.
+It accepts a single parameters.
+
+DespawnLayer(other)
+
+'other' is true/false if the Layer was spawned from another AUXL object.
 
 	exampleLayer:{DespawnLayer:null},
 - - -
@@ -104,10 +109,14 @@ EmitEventParent, EmitEventChild & EmitEventAll
 ---
 - Emit an event from a Core within Layer spawned in the scene whether it is the parent, a single child or every object.
 
-They accept a string or an array of strings as event names EmitEventParent(eventName) & EmitEventAll(eventName)
-The Child version accepts an object that names the child and then accepts a string or an array of strings as event names EmitEventChild(child, eventName)
-- 'eventName' is a string or array of strings.
-- 'child' is the name of the auxl object within the Layer
+They accept a string or an array of strings as event names. The Child version accepts an object that names the child and then accepts a string or an array of strings as event names.
+
+EmitEventParent(eventName)
+EmitEventChild(child, eventName)
+EmitEventAll(eventName)
+
+'eventName' is a string or array of strings.
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{EmitEventParent:'eventName'},
 	exampleLayer:{EmitEventChild:{child: 'example1', eventName: 'eventName'}},
@@ -118,10 +127,14 @@ ChangeParent, ChangeChild & ChangeAll
 ---
 - Change a Layer spawned in the scene whether it is the parent, a single child or every object. Adjust current information or add new information such as position, material, components, etc...
 
-They accept a single or array of property/value objects ChangeParent(propertyValue) & ChangeAll(propertyValue)
-The Child version accepts an object that names the child and then accepts a single or array of property/value objects ChangeChild(child, propertyValue)
-- 'propertyValue' is a single or array of {property:'name', value: 'value'} objects
-- 'child' is the name of the auxl object within the Layer
+They accept a single or array of property/value objects. The Child version accepts an object that names the child and then accepts a single or array of property/value objects.
+
+ChangeParent(propertyValue)
+ChangeChild(child, propertyValue)
+ChangeAll(propertyValue)
+
+'propertyValue' is a single or array of {property:'name', value: 'value'} objects
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{ChangeParent:{property:'material', value:{color: 'green', emissive: 'green',}}},
 	exampleLayer:{ChangeChild:{child: 'example1', propertyValue: {property:'material', value:{color: 'green', emissive: 'green',}}}},
@@ -132,10 +145,14 @@ RemoveComponentParent, RemoveComponentChild & RemoveComponentAll
 ---
 - Remove a component or even a property from a Layer spawned in the Scene whether it is the parent, a single child or every object.
 
-They accept a string or an array of strings as component/property names RemoveComponentParent(property) & RemoveComponentAll(property)
-The Child version accepts an object that names the child and then accepts a string or an array of strings as component/property names RemoveComponentChild(child, property)
-- 'property' is a string or array of strings.
-- 'child' is the name of the auxl object within the Layer
+They accept a string or an array of strings as component/property names. The Child version accepts an object that names the child and then accepts a string or an array of strings as component/property names.
+
+RemoveComponentParent(property)
+RemoveComponentChild(child, property)
+RemoveComponentAll(property)
+
+'property' is a string or array of strings.
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{RemoveComponentParent:'test-component'},
 	exampleLayer:{RemoveComponentChild:{child: 'example1', property: 'test-component'}},
@@ -146,10 +163,14 @@ AnimateParent, AnimateChild & AnimateAll
 ---
 - Add a-frame animation to Layer spawned in the scene whether it is the parent, a single child or every object. If the animation is configured for autoplay will start as soon as the method is ran otherwise will run on delay or event emitted as imported.
 
-They accept a single or array of animProps objects AnimateParent(animProps) & AnimateAll(animProps)
-The Child version accepts an object that names the child and then accepts a single or array of animProps objects AnimateChild(child, animProps)
-- 'animProps' is a single or array of animProps objects
-- 'child' is the name of the auxl object within the Layer
+They accept a single or array of animProps objects. The Child version accepts an object that names the child and then accepts a single or array of animProps objects.
+
+AnimateParent(animProps)
+AnimateChild(child, animProps)
+AnimateAll(animProps)
+
+'animProps' is a single or array of animProps objects
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{AnimateParent:{name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}},
 	exampleLayer:{AnimateChild:{child: 'example1', property: {name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}}},
@@ -160,10 +181,15 @@ SetFlagParent, SetFlagChild & SetFlagAll
 ---
 - Add or change a variable with value attached to a Layer whether it is the parent, a single child or every object. Flag and value persist throughout the page session. Used mainly with instruction conditionals.
 
-They accept a single or array of flagValue objects SetFlagParent(flagValue) & SetFlagAll(flagValue)
-The Child version accepts an object that names the child and then accepts a single or array of flagValue objects SetFlagChild(child, flagValue)
-- 'flagValue' is a single or array of flagValue objects
-- 'child' is the name of the auxl object within the Layer
+They accept a single or array of flagValue objects.
+The Child version accepts an object that names the child and then accepts a single or array of flagValue objects.
+
+SetFlagParent(flagValue)
+SetFlagChild(child, flagValue)
+SetFlagAll(flagValue)
+
+'flagValue' is a single or array of flagValue objects
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{SetFlagParent:{flag:'name', value:true}},
 	exampleLayer:{SetFlagChild:{child: 'example1', flagValue:{flag:'name', value:true}}},
@@ -174,10 +200,14 @@ GetFlagParent, GetFlagChild & GetFlagAll
 ---
 - Retrieve a flag value attached to a Layer whether it is the parent, a single child or every object. Used mainly with instruction conditionals.
 
-They accept a string or array of flag strings GetFlagParent(flag) & GetFlagAll(flag)
-The Child version accepts an object that names the child and then accepts a string or array of flag strings GetFlagChild(child, flag)
-- 'flag' is a single or array of flag objects
-- 'child' is the name of the auxl object within the Layer
+They accept a string or array of flag strings. The Child version accepts an object that names the child and then accepts a string or array of flag strings.
+
+GetFlagParent(flag)
+GetFlagChild(child, flag)
+GetFlagAll(flag)
+
+'flag' is a single or array of flag objects
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{GetFlagParent:'flagName'},
 	exampleLayer:{GetFlagChild:{child: 'example1', flag:'flagName'}},
@@ -188,10 +218,14 @@ EnableDetailParent, EnableDetailChild & EnableDetailAll
 ---
 - Enable a special detailed window that toggles view on raycaster click to provide text information for the Layer whether it is the parent, a single child or every object. Requires the clickable class on each entity to function.
 
-They accept a single or array of detailInfo objects that contains at minimum the key 'text' along with the value of the text in addition to the position, textColor, windowColor, windowWidth & windowHeight if needed. If vec3 position is ommitted, then it is placed above current position EnableDetailParent(detailInfo) & EnableDetailAll(detailInfo)
-The Child version accepts an object that names the child and then accepts a single or array of detailInfo objects EnableDetailChild(child, detailInfo)
-- 'detailInfo' is a single or array of detailInfo objects
-- 'child' is the name of the auxl object within the Layer
+They accept a single or array of detailInfo objects that contains at minimum the key 'text' along with the value of the text in addition to the position, textColor, windowColor, windowWidth & windowHeight if needed. If vec3 position is ommitted, then it is placed above current position. The Child version accepts an object that names the child and then accepts a single or array of detailInfo objects.
+
+EnableDetailParent(detailInfo)
+EnableDetailChild(child, detailInfo)
+EnableDetailAll(detailInfo)
+
+'detailInfo' is a single or array of detailInfo objects
+'child' is the name of the auxl object within the Layer
 
 	exampleLayer:{EnableDetailParent:{text: 'Example Text', textColor: 'black', windowColor: 'white', windowWidth: 2, windowHeight: 2}},
 	exampleLayer:{EnableDetailChild:{child: 'example1', detailInfo:{text: 'Example Text', textColor: 'black', windowColor: 'white', windowWidth: 2, windowHeight: 2}}},
@@ -204,6 +238,10 @@ DisableDetailParent, DisableDetailChild & DisableDetailAll
 
 It does not accept any parameters.
 
+EnableDetailParent()
+EnableDetailChild()
+EnableDetailAll()
+
 	exampleLayer:{DisableDetailParent:null},
 	exampleLayer:{DisableDetailChild:'example1'},
 	exampleLayer:{DisableDetailAll:null},
@@ -215,6 +253,8 @@ GetParentEl
 
 It does not accept any parameters, but returns the in-scene DOM element for various uses.
 
+GetParentEl()
+
 	auxl.exampleLayer.GetParentEl()
 - - -
 
@@ -223,7 +263,10 @@ GetChild
 - Retrieve a child Core from a Layer. You can then run any Core methods on the returned object such as GetEl(). Used as a support method in various other functions, but can also be used as an input for Public methods.
 
 It accepts a single parameter, a string which is the name of the child.
-- 'child' is the name of the auxl object within the Layer
+
+GetChild(child)
+
+'child' is the name of the auxl object within the Layer
 
 	auxl.exampleLayer.GetChild('example1')
 - - -
