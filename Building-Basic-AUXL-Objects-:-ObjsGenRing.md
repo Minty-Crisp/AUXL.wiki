@@ -18,11 +18,11 @@ Wiki Sections
 - - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - ObjsGenRing (Here)
 - - [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
-- - Horizon
-- - SkyBox
-- - Teleport
-- - ImageSwapper
-- - ImageCarousel
+- - [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
+- - [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
+- - [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
+- - [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
+- - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
 - Building Advanced AUXL Objects
 - - Menu
@@ -70,8 +70,8 @@ The example above uses the base Core Data from exampleNameData to generate 30 ve
 
 Each paramter description :
 
-- id : must match named ObjsGenRing object generated
-- objData : must use a Core's Data and not a Core itself
+- id : Name must match named ObjsGenRing object generated
+- objData : Name must use a Core's Data and not a Core itself
 
 - total : The amount of objects to generate
 
@@ -104,6 +104,8 @@ SpawnObjRing
 
 It does not accept any parameters.
 
+SpawnObjRing()
+
 	exampleObjRing:{SpawnObjRing:null},
 - - -
 
@@ -112,6 +114,8 @@ DespawnObjRing
 - Despawns the ObjsGenRing from the environment. When removing via a Scenario, Zone, Scene or Book it is also removed from that respective instruction tracker.
 
 It does not accept any parameters.
+
+DespawnObjRing()
 
 	exampleObjRing:{DespawnObjRing:null},
 - - -
