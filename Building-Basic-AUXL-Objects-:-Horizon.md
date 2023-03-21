@@ -147,6 +147,8 @@ SpawnHorizon
 
 It does not accept any parameters.
 
+SpawnHorizon()
+
 	horizonHills1:{SpawnHorizon:null},
 - - -
 
@@ -155,6 +157,8 @@ DespawnHorizon
 - Despawns the Horizon from the environment. When removing via a Scenario, Zone, Scene or Book it is also removed from that respective instruction tracker.
 
 It does not accept any parameters.
+
+DespawnHorizon()
 
 	horizonHills1:{DespawnHorizon:null},
 - - -
