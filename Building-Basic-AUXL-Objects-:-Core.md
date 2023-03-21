@@ -18,11 +18,11 @@ Wiki Sections
 - - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - [ObjsGenRing](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ObjsGenRing)
 - - [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
-- - Horizon
-- - SkyBox
-- - Teleport
-- - ImageSwapper
-- - ImageCarousel
+- - [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
+- - [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
+- - [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
+- - [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
+- - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
 - Building Advanced AUXL Objects
 - - Menu
@@ -159,6 +159,38 @@ And finally the 'components' key which takes in an object of unique component na
 	};
 
 One more note, asset sources like for 3D models, textures, sounds, etc... can be defined as the a-asset #id, local site location or world site location as long as it passes CORS.
+
+Each paramter description :
+
+- data: Name of Data object for reference.
+
+- id: Name must match named SkyBox object generated.
+
+- entity: The type of entity to be used, defaults to a-entity. Use 'preAdded' if the element exists in the a-scene HTML.
+
+- sources: Object with key names for associated components and the value of the url where the .js is stored.
+
+- sound: Sound object paramters to be added and used if audio is enabled.
+
+- text: Display text. Can be used with geometry, be sure to utilize text offsets to ensure it can be viewed based on the shape.
+
+- geometry: The primitive shape of the object.
+
+- material: The material, shader, image to be applied.
+
+- position: Requires 'new THREE.Vector3()'
+
+- rotation: Requires 'new THREE.Vector3()'
+
+- scale: Requires 'new THREE.Vector3()'
+
+- animations: An object list of animations. Object names must be lowercase.
+
+- mixins: An array of a-mixins predefined within a-scene's a-assets.
+
+- classes: An array of HTML classes. 'clickable' is required for raycaster intersection/selection.
+
+- components: An object list of attached components and paramters. Can also define any other DOM attribute or A-Frame such as gltf-model.
 
 ---
 Core Methods :
