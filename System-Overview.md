@@ -41,7 +41,7 @@ System Overview
 ---
 The A-Frame UX Library (AUXL) engine is made up of 3 main building blocks.
 - Scenarios : A Scenario that encompasses multiple maps of scenes that combine into 1 navigatable experience. 
-- Object Generators : All of the various basic and special objects that you would view & interact with inside the 3D environment.
+- Object Generators : All of the various basic and special objects that you would use, view & interact with inside the 3D environment.
 - Universal Controls : The unified hardware input controls for interacting with the 3D content that a browser can communicate with.
 
 ---
