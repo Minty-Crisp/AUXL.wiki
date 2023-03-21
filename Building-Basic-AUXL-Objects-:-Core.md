@@ -15,7 +15,7 @@ Wiki Sections
 
 - Building Basic AUXL Objects
 - - Core (Here)
-- - Layer
+- - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - ObjsGenRing
 - - MultiAssetGen
 - - Horizon
@@ -245,7 +245,7 @@ Animate
 It accepts a single or an array of animation objects Animate(animProps)
 - 'animProps' is an object or array of objects that define the animation being added along with the name and all required parameters.
 
-exampleName:{Animate:{name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}},
+	exampleName:{Animate:{name: 'testanimation', property: 'propertyName', from: 0, to: 1, dur: 1000, delay: 0, loop: true, dir: 'normal', easing: 'linear', autoplay: true, enabled: true,}},
 - - -
 
 EmitEvent
@@ -301,7 +301,7 @@ GetEl
 ---
 - Retrieve the Core entity element spawned in the scene. Used as a support method in various other functions, but can also be used as an input for Public methods.
 
-It does not accept any parameters, but returns the in-scene DOM element for various used.
+It does not accept any parameters, but returns the in-scene DOM element for various uses.
 
 	auxl.exampleName.GetEl()
 - - -
