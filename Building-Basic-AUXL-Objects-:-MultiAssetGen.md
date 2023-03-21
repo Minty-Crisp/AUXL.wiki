@@ -18,11 +18,11 @@ Wiki Sections
 - - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
 - - [ObjsGenRing](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ObjsGenRing)
 - - MultiAssetGen (Here)
-- - Horizon
-- - SkyBox
-- - Teleport
-- - ImageSwapper
-- - ImageCarousel
+- - [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
+- - [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
+- - [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
+- - [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
+- - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
 - Building Advanced AUXL Objects
 - - Menu
@@ -253,6 +253,8 @@ SpawnMultiAsset
 
 It does not accept any parameters.
 
+SpawnMultiAsset()
+
 	exampleObjRing:{SpawnMultiAsset:null},
 - - -
 
@@ -261,6 +263,8 @@ DespawnMultiAsset
 - Despawns the MultiAssetGen from the environment. When removing via a Scenario, Zone, Scene or Book it is also removed from that respective instruction tracker.
 
 It does not accept any parameters.
+
+DespawnMultiAsset()
 
 	exampleObjRing:{DespawnMultiAsset:null},
 - - -
