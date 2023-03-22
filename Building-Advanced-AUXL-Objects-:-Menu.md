@@ -26,8 +26,7 @@ Wiki Sections
 - - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
 - Building Advanced AUXL Objects
-- - Book
-- - NPC
+- - [NPC w/ Book](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-NPC-w--Book)
 - - Menu (Here)
 
 - Using Special AUXL Objects
