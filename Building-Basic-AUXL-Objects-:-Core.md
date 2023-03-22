@@ -9,9 +9,10 @@ Wiki Sections
 - Quick Start Guide
 
 - Building AUXL Scenarios, Zones and Scenes
-- - Scenario
-- - Zone
-- - Scene
+- - [Instructions](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Instructions)
+- - [Scenario](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scenario)
+- - [Zone](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Zone)
+- - [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
 
 - Building Basic AUXL Objects
 - - Core (Here)
@@ -164,7 +165,7 @@ Each paramter description :
 
 - data: Name of Data object for reference.
 
-- id: Name must match named SkyBox object generated.
+- id: Name must match named Core object generated.
 
 - entity: The type of entity to be used, defaults to a-entity. Use 'preAdded' if the element exists in the a-scene HTML.
 
