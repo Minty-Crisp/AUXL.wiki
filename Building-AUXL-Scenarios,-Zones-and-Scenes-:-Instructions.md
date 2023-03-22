@@ -10,9 +10,9 @@ Wiki Sections
 
 - Building AUXL Scenarios, Zones and Scenes
 - - Instructions (Here)
-- - Scenario
-- - Zone
-- - Scene
+- - [Scenario](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scenario)
+- - [Zone](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Zone)
+- - [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
 
 - Building Basic AUXL Objects
 - - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
