@@ -11,8 +11,8 @@ Wiki Sections
 - Building AUXL Scenarios, Zones and Scenes
 - - [Instructions](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Instructions)
 - - Scenario (Here)
-- - Zone
-- - Scene
+- - [Zone](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Zone)
+- - [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
 
 - Building Basic AUXL Objects
 - - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
@@ -40,7 +40,7 @@ Wiki Sections
 ---
 Building AUXL Scenarios, Zones and Scenes : Scenario
 ---
-Scenario's define global Instructions for All Zones and All Scenes that spawn while under their scope. Scenario's can be utilized in many different way depending on your experience goal. They could hold your entire site whether that be a portfolio, blog, business page. They could be thought of as a Chapter within a larger story or even a Game world during a specific time of events.
+Scenario's define global Instructions for all Zones and all Scenes that spawn while under their scope. Scenario's can be utilized in many different way depending on your experience goal. They could hold your entire site whether that be a portfolio, blog, business page. They could be thought of as a Chapter within a larger story or even a Game world during a specific time of events.
 ---
 Defining a Scenario Data & Scenario Object :
 ---
@@ -55,6 +55,13 @@ Scenarios encapsulate a set of Zones which in turn encapsulate a set of Scenes. 
 			startZone: 'zone0',
 			instructions: 'A demo scenario of traversing a variety of different areas and showcasing the core features and functionality of the A-Frame UX Library engine v0.2.',
 		},
+		controls:{},
+		start:{},
+		delay:{},
+		interval:{},
+		event:{},
+		interaction:{},
+		exit:{},
 	};
 	auxl.scenarioDemo = auxl.Scenario(auxl.scenarioDemoData);
 
@@ -78,7 +85,7 @@ Scenarios swapping is not yet supported, but will be very soon. As with Zone and
 ---
 Instruction Scope :
 ---
-As with the other 2 Instruction objects Zone & Node, anything you define here will persist while in this scope. When Scenario swapping is natively supported just as Zone and Node swapping are, when you move to another Scenario then objects you spawn here will be removed, events you create will be delisted, intervals you set up will be cleared, controls you configure will be reset, etc...
+As with the other Instruction objects, anything you define here will persist while in this scope only. When Scenario swapping is natively supported just as Zone and Node swapping are, when you move to another Scenario then objects you spawn here will be removed, events you create will be delisted, intervals you set up will be cleared, controls you configure will be reset, etc...
 
 ---
 Scenario Methods :
