@@ -12,7 +12,7 @@ Wiki Sections
 - - [Instructions](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Instructions)
 - - [Scenario](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scenario)
 - - Zone (Here)
-- - Scene
+- - [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
 
 - Building Basic AUXL Objects
 - - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
@@ -44,7 +44,7 @@ Zones define a shared set of Instructions for all Scenes within it's scope. They
 ---
 Defining a Zone Data & Zone Object :
 ---
-Zones encapsulate a set of scenes and control how the player navigates through each scene. They control each Scene's mapped connection to all other Scene's within the Zone and in other Zones. You can configure various map setups to act as a normal Hallway, 1 way Gates, single use Key to unlock Doors or always locked Doors. You must have at least 1 scene defined for the Zone to function and set a default starting area which is only really required if that Zone itself is the Scenario default. Otherwise you can navigate to any Scene within the Zone via another Scene's Zone map.
+Zone's encapsulate a set of scenes and control how the player navigates through each scene. They control each Scene's mapped connection to all other Scene's within the Zone and in other Zones. You can configure various map setups to act as a normal Hallway, 1 way Gates, single use Key to unlock Doors or always locked Doors. You must have at least 1 scene defined for the Zone to function and set a default starting area which is only really required if that Zone itself is the Scenario default. Otherwise you can navigate to any Scene within the Zone via another Scene's Zone map.
 
 Basic Zone info required :
 
@@ -142,10 +142,12 @@ Connect key descriptions:
 
 - keepKey: true/false if the 'player' will keep the key on use. If false, then as soon as it is used, that flag will be set to false and the 'player' must get another matching key to re-open the connection once more.
 
+Additional Note, you must generate each Scene used within the Zone before generating the Zone itself as the Zone map connects with each Scene object.
+
 ---
 Instruction Scope :
 ---
-As with the other 2 Instruction objects Scenario & Node, anything you define here will persist while in this scope. So all controls, start, delay, interval, event & interactions object/method/params defined here will persist through all Scenes within this Zone. When you move to another Zone, those will all be removed and cleared as well as the exit section will run.
+As with the other Instruction objects, anything you define here will persist while in this scope only. So all controls, start, delay, interval, event & interactions object/method/params defined here will persist through all Scenes within this Zone. When you move to another Zone, those will all be removed and cleared as well as the exit section will run.
 
 ---
 Zone Methods :
@@ -153,7 +155,7 @@ Zone Methods :
 
 StartScene
 ---
-- Spawns the Zone into the environment along with the default Scene or the Scene selected on map travel.
+- Spawns the Zone's Scene into the environment and the Zone if it has not already been loaded. While you can run this manually, if so it will not load the Scenario it belongs to. So it is best to run the Scenario method instead.
 
 It accepts a single parameter.
 
