@@ -6,35 +6,39 @@ Wiki Sections
 
 - [System Overview](https://github.com/Minty-Crisp/AUXL/wiki/System-Overview)
 
-- Quick Start Guide
+- [Getting Started with AUXL](https://github.com/Minty-Crisp/AUXL/wiki/Getting-Started-with-AUXL)
 
-- Building AUXL Scenarios, Zones and Scenes
-- - [Instructions](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Instructions)
-- - [Scenario](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scenario)
-- - [Zone](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Zone)
-- - [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
+- [Customizing AUXL Controls](https://github.com/Minty-Crisp/AUXL/wiki/Customizing-AUXL-Controls)
 
-- Building Basic AUXL Objects
-- - [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
-- - [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
-- - [ObjsGenRing](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ObjsGenRing)
-- - [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
-- - [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
-- - [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
-- - [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
-- - [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
-- - [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
+Building AUXL Scenarios, Zones and Scenes
+- [Instructions](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Instructions)
+- [Scenario](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scenario)
+- [Zone](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Zone)
+- [Scene](https://github.com/Minty-Crisp/AUXL/wiki/Building-AUXL-Scenarios,-Zones-and-Scenes-:-Scene)
 
-- Building Advanced AUXL Objects
-- - [NPC w/ Book](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-NPC-w--Book)
-- - [Menu](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-Menu)
-- - [MemoryGame](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-MemoryGame)
+Building Basic AUXL Objects
+- [Core](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Core)
+- [Layer](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Layer)
+- [ObjsGenRing](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ObjsGenRing)
+- [MultiAssetGen](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-MultiAssetGen)
+- [Horizon](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Horizon)
+- [SkyBox](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-SkyBox)
+- [Teleport](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-Teleport)
+- [ImageSwapper](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageSwapper)
+- [ImageCarousel](https://github.com/Minty-Crisp/AUXL/wiki/Building-Basic-AUXL-Objects-:-ImageCarousel)
 
-- Using Special AUXL Objects
-- - Player (Here)
-- - HamMenu
+Building Advanced AUXL Objects
+- [NPC w/ Book](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-NPC-w--Book)
+- [Menu](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-Menu)
+- [MemoryGame](https://github.com/Minty-Crisp/AUXL/wiki/Building-Advanced-AUXL-Objects-:-MemoryGame)
 
-- Customizing AUXL Controls
+Using Special AUXL Objects
+- Player (Here)
+- [HamMenu](https://github.com/Minty-Crisp/AUXL/wiki/Using-Special-AUXL-Objects-:-HamMenu)
+
+Demo & Examples
+- [Demo](https://minty-crisp.github.io/AUXL/)
+- [Starter](https://minty-crisp.github.io/AUXL/starter.html)
 
 ---
 Using Special AUXL Objects : Player
@@ -110,26 +114,27 @@ Player Controls :
 A key part of AUXL, is the Universal Controls that adapts to any input configuration. These various sets of inputs all tie into a unified set of actions which are generalized below.
 
 View Direction :
-
-The Camera movement.
+- The Camera movement.
 
 Snap Left Turn :
-
-Quick Left 45 Degree Player Turning.
+- Quick Left 45 Degree Player Turning.
 
 Snap Right Turn :
-
-Quick Right 45 Degree Player Turning.
+- Quick Right 45 Degree Player Turning.
 
 Locomotion Direction :
+- The Player Rig movement.
 
-The Player Rig movement.
+Main Click :
+- Select Object at Raycast Intersection.
+
+Alternative Click :
+- An Alternative Select Input.
 
 Action 1 - 6 :
+- Any AUXL Object Method or AUXL Object Component Method configurable within a Scenario, Zone or Scene.
 
-Any AUXL Object Method or AUXL Object Component Method configurable within a Scenario, Zone or Scene.
-
-Only the Actions are currently customizable as all others are controlled by the AUXL system. You can find out more on how to change the Actions in the Customizing AUXL Controls wiki page.
+Only the Actions and Alt Click are currently customizable as all others are controlled by the AUXL system.You can find out more on how to change the Actions in the Customizing AUXL Controls wiki page.
 
 ---
 Control Configurations :
@@ -137,16 +142,13 @@ Control Configurations :
 When you load the AUXL library, you are prompted by a HTML menu that allows you to start the Scenario and provides a few important settings to change. For the Player object, we have the Controls Configuration settings.
 
 Desktop Mode :
-
-Use a Keyboard and Mouse to control the player. Mouse controls the Camera view while providing the main click selection with the Left Click Mouse and an alternative click with the Right Click Mouse. On Keyboard by default the Locomotion is setup for WASD/Arrow keys as well as the Actions 1-6 which are configured for QERCVB in addition to Snap Turning Left/Right with ZX. These keys can be altered within the Universal Controls component inside the object controls that hold each key as an array tied to each action.
+- Use a Keyboard and Mouse to control the player. Mouse controls the Camera view while providing the main click selection with the Left Click Mouse and an alternative click with the Right Click Mouse. On Keyboard by default the Locomotion is setup for WASD/Arrow keys as well as the Actions 1-6 which are configured for QERCVB in addition to Snap Turning Left/Right with ZX. These keys can be altered within the Universal Controls component inside the object controls that hold each key as an array tied to each action.
 
 Mobile Mode :
-
-Use Touchscreen HTML Buttons and Gryo to control the player. Gyro controls the Camera view and the any non-button Touchscreen area is the main click. When in Mobile mode, the HTML controller displays provided Button access to all other Actions including 8 cardinal directions for Locomotion, an Alt click, 6 Actions Buttons and A Start/Select (not configured just yet).
+- Use Touchscreen HTML Buttons and Gryo to control the player. Gyro controls the Camera view and the any non-button Touchscreen area is the main click. When in Mobile mode, the HTML controller displays provided Button access to all other Actions including 8 cardinal directions for Locomotion, an Alt click, 6 Actions Buttons and A Start/Select (not configured just yet).
 
 VR Mode :
-
-Currently only Dual Advanced Controllers support access to every Action function including Locomotion and Snap Turning, but Universal Controls are continually being updated to support every possible setup and workaround the lack of physical buttons keep all interactions possible.
+- Currently only Dual Advanced Controllers support access to every Action function including Locomotion and Snap Turning, but Universal Controls are continually being updated to support every possible setup and workaround the lack of physical buttons keep all interactions possible.
 
 Dual Advance(6DoF) Controllers : (Access to All)
 
@@ -183,7 +185,7 @@ These exact controls are used within the main AUXL demo configured to the entire
 		action6Down:{auxlObj: 'player', component: false, func: 'ToggleSittingMode'},
 	},
 
-The above instructions add the Walk Speed toggleSpeed function inside our Locomotion component attached to the Player to Action1 which would be Desktop Key Q, Mobile HTML Button A and VR Left Controller Button X. It adds the Player method ToggleCrouch to Action5 which would be Desktop Key V, Mobile HTML Button E and VR Other Joystick Up. And finally adds the Player method ToggleSittingMode to Action6 which would be Desktop Key B, Mobile HTML Button F and VR Other Joystick Down.
+The above instructions add the Walk Speed toggleSpeed function inside our Locomotion component attached to the Player to Action1 which would be Desktop Key Q, Mobile HTML Button A and VR Left Controller Button X. It adds the Player method ToggleCrouch to Action5 which would be Desktop Key V, Mobile HTML Button E and VR Other Joystick Down. And finally adds the Player method ToggleSittingMode to Action6 which would be Desktop Key B, Mobile HTML Button F and VR Other Joystick Up.
 
 Learn more about customizing the controls section in the Customizing AUXL Controls wiki page.
 
