@@ -36,6 +36,10 @@ Using Special AUXL Objects
 - [Player](https://github.com/Minty-Crisp/AUXL/wiki/Using-Special-AUXL-Objects-:-Player)
 - [HamMenu](https://github.com/Minty-Crisp/AUXL/wiki/Using-Special-AUXL-Objects-:-HamMenu)
 
+Demo & Examples
+- [Demo](https://minty-crisp.github.io/AUXL/)
+- [Starter](https://minty-crisp.github.io/AUXL/starter.html)
+
 ---
 Getting Started with AUXL
 ---
@@ -239,4 +243,5 @@ Final Notes :
 ---
 And that's it! We have gone over the entire Starter Scenario through the main Scenario, Zone0, Zone1, Zone0Scene0, Zone0Scene1 and Zone1Scene0. If you haven't already, check out the other Wiki Sections to get a more in-depth knowledge about each AUXL object and how they are used as well as the Instructions for each Scenario, Zone, Scene and even NPC Books.
 
-If you have made it this far, let me just say Thank You! AUXL has been a dream of mine and a labor of love. I still have so much more to accomplish and it will far easier if I can get others to test, play with, contribute, donate or just offer words of encouragement to keep going. This all wouldn't be possible without the open source work of so many others as well especially the teams that have made A-Frame and Three.js! If you are interested in discussing AUXL further, have any questions or even interested in collaborating with me please reach out to me. You can find all my contact info on my [website](https://mintycrisp.com) or even my Github profile here. Thank You ^_^
+Enjoy!
+---
